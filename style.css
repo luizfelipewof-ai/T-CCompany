@@ -1,0 +1,161 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+body {
+  background-color: #0e0e0e;
+  color: #ffffff;
+  line-height: 1.6;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  background: linear-gradient(135deg, #000, #1a1a1a);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  letter-spacing: 2px;
+}
+
+.subtitle {
+  max-width: 600px;
+  margin: 20px 0;
+  color: #bdbdbd;
+}
+
+/* BOTÕES */
+.btn-primary {
+  padding: 14px 28px;
+  border: 1px solid #fff;
+  color: #fff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background-color: #fff;
+  color: #000;
+}
+
+/* SEÇÕES */
+section {
+  padding: 80px 10%;
+}
+
+h2 {
+  margin-bottom: 30px;
+  font-size: 2rem;
+}
+
+/* SOBRE */
+.about p {
+  max-width: 800px;
+  color: #cccccc;
+}
+
+/* SERVIÇOS */
+.services {
+  background-color: #111;
+}
+
+.service-card {
+  border: 1px solid #222;
+  padding: 30px;
+  margin-bottom: 20px;
+  transition: 0.3s;
+}
+
+.service-card:hover {
+  border-color: #fff;
+  transform: translateY(-5px);
+}
+
+.service-card h3 {
+  margin-bottom: 10px;
+}
+
+/* PROVAS SOCIAIS */
+.social-proof {
+  background-color: #0b0b0b;
+}
+
+.proof {
+  margin-bottom: 20px;
+  color: #bdbdbd;
+}
+
+/* CTA */
+.cta {
+  text-align: center;
+  background: #000;
+}
+
+/* WHATSAPP FLUTUANTE */
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25d366;
+  color: #fff;
+  font-size: 26px;
+  padding: 15px;
+  border-radius: 50%;
+  text-decoration: none;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+/* FOOTER */
+.footer {
+  background-color: #080808;
+  border-top: 1px solid #1f1f1f;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+  padding: 60px 10%;
+}
+
+.footer h3,
+.footer h4 {
+  margin-bottom: 15px;
+}
+
+.footer p,
+.footer li {
+  color: #bdbdbd;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.footer ul {
+  list-style: none;
+}
+
+.footer li {
+  margin-bottom: 8px;
+}
+
+.footer-brand h3 {
+  letter-spacing: 1px;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid #1f1f1f;
+  font-size: 13px;
+  color: #777;
+}
+
